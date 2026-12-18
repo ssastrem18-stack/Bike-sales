@@ -1,38 +1,3 @@
 # Bike-sales
 
-select Age_Group,
-sum(Order_Quantity) as total_quantity
-from sales
-group by Age_Group;
-
-select Sub_Category,
-sum(Revenue) as Total_ventas,
-sum(Cost)  as Total_costos,
-sum(Profit) as Ganancia
-from sales
-group by Sub_Category
-order by Total_ventas Desc
-;
-
-select Product, Year ,
-sum(Revenue) as Total_ventas,
-sum(Cost)  as Total_costos,
-sum(Profit) as Ganancia
-from sales
-group by Product, Year
-order by Year desc, Product asc
-;
-
-select country,
-sum(Revenue) as Total_ventas
-from sales
-group by country;
-
-select Country, state,
-sum(Revenue) as Total_ventas
-from sales
-group by country, state
-order by country;
-
-select *
-from sales
+In this project, I worked with a small database of sales data from a bicycle shop, with the goal of creating dashboards to analyze sales trends over time and to support decision-making. 
