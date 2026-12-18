@@ -1,0 +1,7 @@
+Edad;cantidad;;;
+Youth (<25);16091;;;
+Young Adults (25-34);33936;;edad;Suma de Quantity
+Adults (35-64);51168;;Seniors (64+);694
+Seniors (64+);694;;Youth (<25);16091
+;;;Young Adults (25-34);33936
+;;;Adults (35-64);51168
